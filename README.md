@@ -30,7 +30,7 @@ Desenvolvedor em formação com foco em **Backend**, construindo minha carreira 
 
 ## 📁 Projetos em Destaque
 
-### 🏠 [Estimação de Preços de Imóveis com Regressão Polinomial](https://github.com/davifreire870/RP_imoveis)
+### 🏠 [Estimação de Preços de Imóveis com Regressão Polinomial](https://github.com/davifreire870/rp-im-veis.git)
 Projeto de Machine Learning focado em engenharia de dados e modelagem preditiva. 
 * Construção de um pipeline modular em Python para limpeza e validação de dados de planilhas Excel (`openpyxl`).
 * Implementação de transformação polinomial de grau 2 com `scikit-learn` para capturar relações não-lineares entre variáveis (área, quartos e idade do imóvel).
