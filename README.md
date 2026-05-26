@@ -49,6 +49,6 @@ Se quiser conversar sobre tecnologia, dados, oportunidades ou projetos:
 
 ## 📊 Minhas Estatísticas
 
-<p align="center">
+<p align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=davifreire870&theme=radial" alt="Davi's GitHub Streak" height="180" />
 </p>
