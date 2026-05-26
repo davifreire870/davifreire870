@@ -49,9 +49,6 @@ Se quiser conversar sobre tecnologia, dados, oportunidades ou projetos:
 
 ## 📊 Minhas Estatísticas
 
-## 📊 Minhas Estatísticas
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=davifreire870&show_icons=true&theme=radial&include_all_commits=true" alt="Estatísticas do GitHub" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=davifreire870&layout=compact&theme=radial" alt="Linguagens mais usadas" height="180" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=davifreire870&theme=radial" alt="Davi's GitHub Streak" height="180" />
 </p>
