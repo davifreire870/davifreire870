@@ -1,6 +1,6 @@
 # Olá, eu sou o Davi! 👋
 
-Desenvolvedor em formação com foco em **Backend**, construindo minha carreira com ênfase em **Python** e engenharia de software. Atualmente, estou expandindo meus horizontes e direcionando meus estudos para as áreas de **Análise de Dados** e **Machine Learning**, unindo a solidez da estruturação de sistemas com o poder da inteligência preditiva.
+Desenvolvedor construindo minha carreira com ênfase em **Python** e engenharia de software. Atualmente, estou expandindo meus horizontes e direcionando meus estudos para as áreas de **Análise de Dados** e **Machine Learning**, unindo a solidez da estruturação de sistemas com o poder da inteligência preditiva.
 
 - 🔭 Atualmente desenvolvendo soluções que integram pipelines de dados com arquiteturas modulares.
 - 🌱 Aprofundando conhecimentos em engenharia de atributos, modelagem estatística e frameworks como Flask/Django.
